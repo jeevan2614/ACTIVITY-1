@@ -1,0 +1,30 @@
+ACTIVITY 1
+
+USING MAN COMMAND 
+
+
+1. Using man command, explain the following options:
+
+
+ls -b -- Shows non-printable characters as octal escapes.
+
+ls -c -- Sorts files by ctime (last status change) and shows ctime.
+
+ls -d -- Displays directories themselves, not their contents.
+
+ls -e -- Shows access time in full format.
+
+ls -f -- Disables sorting; lists entries in directory order.
+
+ls -z -- Prints security context (SELinux).
+
+
+2. Explore the following commands:
+
+
+whoami       -- prints current logged-in username  
+pwd          -- prints current working directory  
+cd           -- change directory  
+cd /         -- go to root directory  
+cd ..        -- move one directory up  
+cd <path>    -- move to a specific path
